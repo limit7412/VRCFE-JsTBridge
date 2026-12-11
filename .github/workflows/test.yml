@@ -412,7 +412,7 @@ jobs:
       # 渡さなければ、UNITY_SERIALがあればシリアル、無ければアカウント（Personal）で
       # 認証する
       - name: Run EditMode tests
-        uses: game-ci/unity-test-runner@v4.4.0
+        uses: game-ci/unity-test-runner@v4.4.1
         env:
           UNITY_SERIAL: ${{ secrets.UNITY_SERIAL }}
           UNITY_EMAIL: ${{ secrets.UNITY_EMAIL }}
